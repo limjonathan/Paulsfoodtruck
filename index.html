@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Street Eats Food Truck — Fresh, Fast & Flavor-Packed Street Food</title>
+  <meta name="description" content="Discover Street Eats Food Truck. Serving premium Loaded Street Tacos, Gourmet Burgers, and Crispy Seasoned Fries in Wilmington, DE. Book us for your events!">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+        <span class="logo-text">Street<span class="highlight">Eats</span></span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-links" id="nav-links-container">
+        <a href="#hero" class="nav-link active" id="nav-link-home">Home</a>
+        <a href="#menu" class="nav-link" id="nav-link-menu">Menu</a>
+        <a href="#location" class="nav-link" id="nav-link-location">Find Us</a>
+        <a href="#contact" class="nav-link btn-nav" id="nav-link-contact">Book Event</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Now Serving Wilmington, DE</span>
+      </div>
+      <h1 class="hero-title reveal">
+        Fresh. Fast.<br>
+        <span class="accent-text">Flavor Packed.</span>
+      </h1>
+      <p class="hero-subtitle reveal">Paul's Street Eats brings gourmet, chef-crafted comfort classics straight to your local street corner.</p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-primary" id="hero-btn-menu">
+          Explore Menu <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#location" class="btn btn-secondary" id="hero-btn-location">
+          Where to Find Us <i class="fa-solid fa-location-dot"></i>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span class="mouse-icon">
+        <span class="mouse-wheel"></span>
+      </span>
+      <span class="scroll-text">Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Gourmet Selection</span>
+        <h2 class="section-title">🍴 The Menu</h2>
+        <p class="section-desc">Handcrafted street classics elevated with premium ingredients and signature sauces.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="menu-filters reveal" id="menu-filters-container">
+        <button class="filter-btn active" data-filter="all" id="btn-filter-all">All Eats</button>
+        <button class="filter-btn" data-filter="mains" id="btn-filter-mains">Mains</button>
+        <button class="filter-btn" data-filter="sides" id="btn-filter-sides">Sides</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-items-grid">
+        
+        <!-- Menu Item 1 -->
+        <div class="menu-card reveal" data-category="mains">
+          <div class="card-img-wrapper">
+            <img src="assets/loaded_tacos.jpg" alt="Loaded Street Tacos">
+            <div class="card-tag">Best Seller</div>
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3 class="card-item-title">Loaded Street Tacos</h3>
+              <span class="card-price">$10</span>
+            </div>
+            <p class="card-desc">Choice of premium Beef, tender Chicken, or flavorful Vegan crumbles. Topped with fresh diced onions, chopped cilantro, cotija cheese, and drizzled with house avocado-lime cream.</p>
+            <div class="card-footer-tags">
+              <span class="food-tag"><i class="fa-solid fa-leaf"></i> Vegan Option</span>
+              <span class="food-tag"><i class="fa-solid fa-wheat-awn-circle-exclamation"></i> Gluten Free</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="menu-card reveal" data-category="mains">
+          <div class="card-img-wrapper">
+            <img src="assets/gourmet_burger.jpg" alt="Gourmet Burger">
+            <div class="card-tag">Chef's Special</div>
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3 class="card-item-title">Gourmet Burgers</h3>
+              <span class="card-price">$12</span>
+            </div>
+            <p class="card-desc">Juicy flame-grilled Angus beef patty topped with melted aged cheddar, crisp heirloom lettuce, fresh vine-ripened tomatoes, red onions, and Paul's famous signature smokey burger sauce on a toasted brioche bun.</p>
+            <div class="card-footer-tags">
+              <span class="food-tag"><i class="fa-solid fa-circle-check"></i> Fresh Angus</span>
+              <span class="food-tag"><i class="fa-solid fa-fire"></i> Flame Grilled</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="menu-card reveal" data-category="sides">
+          <div class="card-img-wrapper">
+            <img src="assets/crispy_fries.jpg" alt="Seasoned Crispy Fries">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3 class="card-item-title">Seasoned Fries</h3>
+              <span class="card-price">$5</span>
+            </div>
+            <p class="card-desc">Golden, extra-crispy rustic cut French fries tossed in our secret house blend seasoning of garlic, sea salt, smoked paprika, and fresh parsley. Served piping hot with a side of house ranch.</p>
+            <div class="card-footer-tags">
+              <span class="food-tag"><i class="fa-solid fa-circle-check"></i> Vegetarian</span>
+              <span class="food-tag"><i class="fa-solid fa-pepper-hot"></i> House Spiced</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Bento Section -->
+  <section class="location-section" id="location">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Current Coordinates</span>
+        <h2 class="section-title">📍 Where to Find Us</h2>
+        <p class="section-desc">Track our daily setups and make sure to catch us while we're hot!</p>
+      </div>
+
+      <div class="bento-grid">
+        
+        <!-- Bento 1: Current Spot Map Card -->
+        <div class="bento-card map-card reveal">
+          <div class="map-overlay">
+            <div class="tracker-status">
+              <span class="pulse-dot"></span>
+              Live Location: <strong>Wilmington, DE</strong>
+            </div>
+            <p class="map-subtext">Find our exact daily street corner pins on our live social updates.</p>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="btn-insta-tracker">
+              <i class="fa-brands fa-instagram"></i> Follow Live Location
+            </a>
+          </div>
+          <div class="map-abstract-bg">
+            <div class="grid-line"></div>
+            <div class="grid-line"></div>
+            <div class="grid-line"></div>
+            <div class="map-pin"><i class="fa-solid fa-location-dot"></i></div>
+          </div>
+        </div>
+
+        <!-- Bento 2: Schedule/Hours Card -->
+        <div class="bento-card schedule-card reveal">
+          <h3 class="bento-title"><i class="fa-regular fa-clock"></i> Weekly Hours</h3>
+          <div class="schedule-list">
+            <div class="schedule-item current">
+              <span class="day">Mon – Fri</span>
+              <span class="time">11:00 AM – 3:00 PM</span>
+            </div>
+            <div class="schedule-item offline">
+              <span class="day">Sat – Sun</span>
+              <span class="time">Private Catering Only</span>
+            </div>
+          </div>
+          <div class="schedule-badge">
+            <i class="fa-solid fa-circle-info"></i> Closed on major holidays.
+          </div>
+        </div>
+
+        <!-- Bento 3: Event Booking Promo -->
+        <div class="bento-card promo-card reveal">
+          <h3 class="bento-title"><i class="fa-solid fa-truck-ramp-box"></i> Private Catering</h3>
+          <p>Host the ultimate party! Bring the Street Eats experience straight to your office, wedding reception, or backyard gathering.</p>
+          <a href="#contact" class="promo-link" id="promo-booking-link">Inquire About Catering <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Booking Section -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="contact-grid">
+        
+        <!-- Left details column -->
+        <div class="contact-details reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">📞 Let's Eat!</h2>
+          <p class="contact-text">Have a question about our menu, need nutritional/allergen info, or want to schedule Paul's Food Truck for a private event? Send us a message!</p>
+          
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div class="info-body">
+                <span class="info-label">Email Us</span>
+                <a href="mailto:yourevents@streeteats.com" class="info-val">yourevents@streeteats.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+              <div class="info-body">
+                <span class="info-label">Call Us</span>
+                <a href="tel:1234567890" class="info-val">(123) 456‑7890</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right form column -->
+        <div class="contact-form-wrapper reveal">
+          <form class="booking-form" id="truck-booking-form">
+            <h3 class="form-title">Catering & Event Inquiry</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-date">Preferred Date</label>
+                <input type="date" id="contact-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-type">Event Type</label>
+                <select id="contact-type" name="type" required>
+                  <option value="" disabled selected>Select event type</option>
+                  <option value="corporate">Corporate Lunch</option>
+                  <option value="birthday">Birthday Party</option>
+                  <option value="wedding">Wedding Catering</option>
+                  <option value="other">Other Celebration</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Tell us about your event</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Est. guest count, location, special dietary requirements, etc..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+              Send Inquiry <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo" id="footer-logo-link">
+          <span class="logo-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+          <span class="logo-text">Street<span class="highlight">Eats</span></span>
+        </a>
+        <p class="footer-tagline">Fresh • Fast • Flavor Packed</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link" id="footer-social-insta"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-link" id="footer-social-fb"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-link" id="footer-social-tw"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Street Eats Food Truck. All rights reserved.</p>
+        <p class="maker-credit">Crafted for Paul's Food Truck</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Area -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
